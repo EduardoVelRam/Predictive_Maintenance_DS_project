@@ -1,0 +1,56 @@
+{
+  "origen": "DEMO SINTÉTICA",
+  "modelo": "random_forest",
+  "config": {
+    "semilla": 42,
+    "ventana": 10,
+    "folds": 4,
+    "fracciones_validacion": [
+      0.45,
+      0.65,
+      0.85
+    ],
+    "alerta_critica": 20,
+    "alerta_preventiva": 50,
+    "objetivo_mejora_rmse": 0.15,
+    "n_jobs": 2
+  },
+  "versiones": {
+    "python": "3.13.5",
+    "sklearn": "1.8.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "datos": {
+    "filas_train": 10603,
+    "filas_test": 2753,
+    "motores_train": 60,
+    "motores_test": 25,
+    "sha256": {}
+  },
+  "metricas_test": {
+    "mae": 8.475356142463282,
+    "rmse": 11.316998640731557,
+    "r2": 0.9203640664767957,
+    "nasa_score": 44.28687213467849,
+    "sesgo": 0.44227494106256016
+  },
+  "baseline_test": {
+    "mae": 39.24,
+    "rmse": 44.172842335534625,
+    "r2": -0.21326938306093757,
+    "nasa_score": 7913.503806375279,
+    "sesgo": 18.52
+  },
+  "mejora_rmse": 0.7438018917875326,
+  "criterio_rmse_cumplido": true,
+  "rmse_cv": {
+    "random_forest": 15.073675477813552,
+    "hist_gradient_31": 15.332538604025824,
+    "hist_gradient_15": 16.562789588106085,
+    "ridge_100": 28.284653773138402,
+    "ridge_20": 29.273305756602635,
+    "ridge_1": 29.64794933103378,
+    "baseline_mediana": 42.07418662675529
+  }
+}

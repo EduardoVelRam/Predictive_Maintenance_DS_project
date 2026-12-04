@@ -1,0 +1,8 @@
+semilla: 42
+ventana: 10
+folds: 4
+fracciones_validacion: [0.45, 0.65, 0.85]
+alerta_critica: 20
+alerta_preventiva: 50
+objetivo_mejora_rmse: 0.15
+n_jobs: 2
