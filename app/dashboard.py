@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 st.set_page_config(page_title='Mantenimiento predictivo', layout='wide')
 st.title('Mantenimiento predictivo de motores')
 st.caption('Pronóstico de vida útil restante | C-MAPSS FD001 | Prototipo no certificado')
-modo = st.sidebar.radio('Experimento', ['Demostración sintética', 'NASA FD001'])
+modo = st.sidebar.radio('Experimento', ['Demostración sintética', 'NASA FD001'], index=1)
 carpeta = ROOT / 'reports' / ('demo' if modo.startswith('Demostración') else 'fd001')
 if not (carpeta / 'metricas.json').exists():
     st.warning('No hay artefactos. Ejecución requerida: mantenimiento entrenar' + (' --demo' if modo.startswith('Demostración') else ''))
